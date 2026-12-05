@@ -56,12 +56,6 @@ Au premier lancement, EasyOCR télécharge ses modèles de lecture (connexion In
 
 ![Plaque détectée et lue](results/exemple_1_resultat.jpg)
 
-## Limites
-
-- Les métriques ci-dessus mesurent la **détection** de la plaque. La précision de la **lecture OCR** n'a pas été mesurée sur un jeu annoté.
-- EasyOCR est utilisé en mode anglais avec les caractères A-Z et 0-9 : les lettres arabes ne sont pas lues.
-- La lecture est sensible au flou, à l'inclinaison et aux reflets ; le système n'a pas été testé sur des plaques marocaines.
-- Les scores sont mesurés sur le jeu de validation ; aucun jeu de test indépendant n'a été évalué.
 
 ## Pistes d'amélioration
 
