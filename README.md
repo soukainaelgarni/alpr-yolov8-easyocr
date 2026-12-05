@@ -56,14 +56,6 @@ Au premier lancement, EasyOCR télécharge ses modèles de lecture (connexion In
 
 ![Plaque détectée et lue](results/exemple_1_resultat.jpg)
 
-
-## Pistes d'amélioration
-
-- Mesurer la précision de l'OCR sur un jeu de plaques annotées.
-- Entraîner ou affiner la reconnaissance des caractères pour les plaques locales.
-- Traiter des vidéos avec suivi des véhicules.
-- Exposer le modèle via une API REST dans un conteneur Docker.
-
 ## Technologies
 
 Python, YOLOv8 (Ultralytics), PyTorch, OpenCV, EasyOCR, NumPy, Matplotlib, Google Colab.
